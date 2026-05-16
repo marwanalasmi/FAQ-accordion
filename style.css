@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Work Sans", sans-serif;
+  background-color: hsl(275, 100%, 97%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  flex-direction: column;
+  max-width: 700px;
+  background-color: hsl(0, 100%, 100%);
+  padding: 2rem;
+  border-radius: 1.5rem;
+}
+
+.accordion-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.accordion-header h1 {
+  color: hsl(292, 42%, 14%);
+  margin: 1rem;
+}
+
+.bg-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 320px;
+  background-image: url("./assets/images/background-pattern-desktop.svg");
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.question-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding-bottom: 1rem;
+}
+
+.question-row h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding-right: 0.8rem;
+  color: hsl(292, 42%, 14%);
+}
+
+.question-row:hover h2 {
+  color: hsl(291, 61%, 54%);
+}
+.answerBlock {
+  margin-top: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px hsla(293, 16%, 49%, 0.192) solid;
+}
+
+.answerBlock p {
+  font-size: 1rem;
+  font-weight: 400;
+
+  line-height: 1.5;
+  color: hsl(292, 16%, 49%);
+}
+
+.questionBlock {
+  margin: 1rem 0;
+}
+
+.questionBlock:last-child .answerBlock {
+  border: none;
+}
