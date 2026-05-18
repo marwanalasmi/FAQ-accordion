@@ -10,6 +10,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
   min-height: 100vh;
   position: relative;
 }
@@ -107,4 +108,25 @@ body {
   .bg-header {
     background-image: url("./assets/images/background-pattern-mobile.svg");
   }
+}
+
+.attribution {
+  font-size: 1rem;
+  font-weight: 700;
+  color: hsl(292, 42%, 14%);
+  margin-top: 1rem;
+}
+
+.attribution a {
+  color: hsl(291, 61%, 54%);
+  text-decoration: none;
+}
+
+.attribution a:visited {
+  color: hsla(291, 61%, 54%, 0.267);
+}
+
+.attribution a:hover {
+  color: hsl(291, 100%, 62%);
+  text-decoration: underline;
 }
